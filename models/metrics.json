@@ -1,0 +1,107 @@
+{
+  "moods": [
+    "happy",
+    "sad",
+    "angry",
+    "romantic"
+  ],
+  "holdout_accuracy": 0.9083333333333333,
+  "cv_accuracy": 0.9208333333333333,
+  "cv_std": 0.02788866755113584,
+  "cv_balanced_accuracy": 0.9208333333333334,
+  "cv_macro_f1": 0.920818105222507,
+  "chance": 0.25,
+  "n_train": 960,
+  "n_test": 240,
+  "n_total": 1200,
+  "per_mood": {
+    "happy": {
+      "precision": 0.9153094462540716,
+      "recall": 0.9366666666666666,
+      "f1-score": 0.9258649093904449,
+      "support": 300.0
+    },
+    "sad": {
+      "precision": 0.9288135593220339,
+      "recall": 0.9133333333333333,
+      "f1-score": 0.9210084033613445,
+      "support": 300.0
+    },
+    "angry": {
+      "precision": 0.9228187919463087,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.919732441471572,
+      "support": 300.0
+    },
+    "romantic": {
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9166666666666666,
+      "support": 300.0
+    }
+  },
+  "class_counts": {
+    "angry": 300,
+    "romantic": 300,
+    "happy": 300,
+    "sad": 300
+  },
+  "top_words": {
+    "angry": [
+      "veins",
+      "tearing",
+      "rage",
+      "violent",
+      "blood",
+      "thunder",
+      "blind",
+      "ready",
+      "burns",
+      "angry",
+      "stand",
+      "words"
+    ],
+    "happy": [
+      "high",
+      "flying",
+      "laughing",
+      "ear",
+      "summer",
+      "running",
+      "wild",
+      "free",
+      "happy",
+      "friends",
+      "fun",
+      "having"
+    ],
+    "romantic": [
+      "dream",
+      "pure",
+      "moment",
+      "longed",
+      "beloved",
+      "belongs",
+      "youre",
+      "forever",
+      "close",
+      "soft",
+      "darling",
+      "hold"
+    ],
+    "sad": [
+      "ache",
+      "unkind",
+      "awake",
+      "lie",
+      "silence",
+      "left",
+      "runs",
+      "deep",
+      "sorrow",
+      "cold",
+      "numb",
+      "regret"
+    ]
+  }
+}
