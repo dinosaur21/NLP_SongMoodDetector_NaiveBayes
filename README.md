@@ -1,4 +1,4 @@
-# Lyrics Mood Detector (Naive Bayes, generated data)
+# Lyrics Mood Detector (Naive Bayes)
 
 A small NLP project that predicts the mood of song lyrics (**happy, sad, angry, romantic**) with a
 TF-IDF + Multinomial Naive Bayes pipeline, wrapped in a Streamlit app with a pastel interface.
