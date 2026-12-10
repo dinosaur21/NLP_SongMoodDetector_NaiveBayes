@@ -17,6 +17,8 @@ TF-IDF + Multinomial Naive Bayes pipeline, wrapped in a Streamlit app with a pas
 
 ## Results (on the generated data)
 
+![Uploading Screenshot 2026-12-10 at 4.02.42 PM.png…]()
+
 | Metric | Score |
 |---|---|
 | Cross-validated accuracy (5-fold) | 92.1% |
