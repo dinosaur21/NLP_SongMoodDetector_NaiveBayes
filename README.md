@@ -26,6 +26,12 @@ TF-IDF + Multinomial Naive Bayes pipeline, wrapped in a Streamlit app with a pas
 | Balanced accuracy / macro F1 | 92.1% / 0.92 |
 | Chance level (4 moods) | 25% |
 
+## Mood Changes throughout the song
+<img width="1119" height="436" alt="Screenshot 2026-12-10 at 4 08 20 PM" src="https://github.com/user-attachments/assets/f900c2ba-7b96-49c8-8919-a251cb3a45da" />
+
+## Classification
+<img width="522" height="534" alt="Screenshot 2026-12-10 at 4 08 45 PM" src="https://github.com/user-attachments/assets/122da966-21d0-4af8-b7cf-d19154ced014" />
+
 ## Project structure
 
 ```
@@ -51,7 +57,7 @@ ipynb-ai/              Jupyter notebook version of the same pipeline
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-streamlit run app.py
+./.venv/bin/python -m streamlit run app.py
 ```
 
 If Streamlit complains about a scikit-learn version, rebuild the model on your machine and try again:
