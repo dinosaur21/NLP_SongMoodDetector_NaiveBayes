@@ -17,7 +17,7 @@ TF-IDF + Multinomial Naive Bayes pipeline, wrapped in a Streamlit app with a pas
 
 ## Results (on the generated data)
 
-![Uploading Screenshot 2026-12-10 at 4.02.42 PM.png…]()
+<img width="432" height="268" alt="Screenshot 2026-12-10 at 4 02 42 PM" src="https://github.com/user-attachments/assets/e2067ad1-c159-4ff2-b57f-a3ead5cd07ee" />
 
 | Metric | Score |
 |---|---|
